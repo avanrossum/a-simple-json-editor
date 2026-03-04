@@ -1,0 +1,8 @@
+node_modules/
+dist-main/
+dist-renderer/
+dist/
+*.dmg
+*.zip
+*.blockmap
+.DS_Store

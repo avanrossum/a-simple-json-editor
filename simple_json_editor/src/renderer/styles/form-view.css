@@ -1,0 +1,172 @@
+/* ── Form View (Access-Style) ── */
+
+.form-view {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-xl);
+  background: var(--bg-primary);
+}
+
+.form-view-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+/* ── Form Section (object/array group) ── */
+
+.form-section {
+  margin-bottom: var(--space-lg);
+}
+
+.form-section-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) 0;
+  cursor: pointer;
+  user-select: none;
+}
+
+.form-section-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  color: var(--text-muted);
+  transition: transform var(--transition-fast);
+}
+
+.form-section-toggle.expanded {
+  transform: rotate(90deg);
+}
+
+.form-section-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.form-section-type {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: normal;
+}
+
+.form-section-actions {
+  margin-left: auto;
+  display: flex;
+  gap: var(--space-xs);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.form-section-header:hover .form-section-actions {
+  opacity: 1;
+}
+
+.form-section-content {
+  padding-left: var(--tree-indent);
+  border-left: 1px solid var(--border-color);
+  margin-left: var(--space-md);
+}
+
+/* ── Form Field (key-value row) ── */
+
+.form-field {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  min-height: var(--form-field-height);
+  padding: var(--space-xs) 0;
+}
+
+.form-field-label {
+  flex-shrink: 0;
+  width: var(--form-label-width);
+  font-size: 12px;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.form-field-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.form-field-input input,
+.form-field-input select {
+  width: 100%;
+  height: var(--form-field-height);
+  padding: 0 var(--space-md);
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.form-field-input input:focus,
+.form-field-input select:focus {
+  border-color: var(--accent);
+}
+
+.form-field-input input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  accent-color: var(--accent);
+}
+
+.form-field-actions {
+  display: flex;
+  gap: var(--space-xs);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.form-field:hover .form-field-actions {
+  opacity: 1;
+}
+
+/* ── Form Type Indicator ── */
+
+.form-field-type {
+  flex-shrink: 0;
+  font-size: 10px;
+  color: var(--text-muted);
+  width: 40px;
+  text-align: right;
+}
+
+/* ── Add Field/Item Button ── */
+
+.form-add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-md);
+  margin-top: var(--space-sm);
+  border: 1px dashed var(--border-color);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-system);
+  font-size: 11px;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.form-add-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

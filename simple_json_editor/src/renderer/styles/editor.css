@@ -1,0 +1,136 @@
+/* ── CodeMirror Editor Container ── */
+
+.editor-wrapper {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+.editor-wrapper .cm-editor {
+  height: 100%;
+  font-family: var(--editor-font-family);
+  font-size: var(--editor-font-size);
+}
+
+.editor-wrapper .cm-editor.cm-focused {
+  outline: none;
+}
+
+/* ── CodeMirror Gutter ── */
+
+.editor-wrapper .cm-gutters {
+  background: var(--bg-surface);
+  border-right: 1px solid var(--border-color);
+  color: var(--text-muted);
+}
+
+.editor-wrapper .cm-activeLineGutter {
+  background: var(--bg-hover);
+}
+
+/* ── CodeMirror Lines ── */
+
+.editor-wrapper .cm-content {
+  font-family: var(--editor-font-family);
+  font-size: var(--editor-font-size);
+  padding: var(--space-md) 0;
+}
+
+.editor-wrapper .cm-line {
+  padding: 0 var(--space-md);
+}
+
+.editor-wrapper .cm-activeLine {
+  background: var(--bg-hover);
+}
+
+/* ── CodeMirror Selection ── */
+
+.editor-wrapper .cm-selectionBackground {
+  background: var(--accent-selection) !important;
+}
+
+.editor-wrapper .cm-editor.cm-focused .cm-selectionBackground {
+  background: var(--accent-selection) !important;
+}
+
+/* ── CodeMirror Cursor ── */
+
+.editor-wrapper .cm-cursor {
+  border-left-color: var(--text-primary);
+}
+
+/* ── CodeMirror Fold ── */
+
+.editor-wrapper .cm-foldGutter span {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1;
+}
+
+.editor-wrapper .cm-foldGutter span:hover {
+  color: var(--text-primary);
+}
+
+/* ── CodeMirror Matching Brackets ── */
+
+.editor-wrapper .cm-matchingBracket {
+  background: var(--accent-selection);
+  outline: 1px solid var(--accent);
+}
+
+/* ── JSON Validation Error ── */
+
+.editor-error-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-xs) var(--space-md);
+  background: var(--diff-removed-bg);
+  border-top: 1px solid var(--error);
+  color: var(--error);
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.editor-error-bar svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+/* ── Search & Replace Bar ── */
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.search-bar input {
+  height: 26px;
+  padding: 0 var(--space-md);
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  outline: none;
+  flex: 1;
+  min-width: 0;
+}
+
+.search-bar input:focus {
+  border-color: var(--accent);
+}
+
+.search-count {
+  font-size: 11px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}

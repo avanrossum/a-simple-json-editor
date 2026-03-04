@@ -1,0 +1,73 @@
+@import '../renderer/styles/variables.css';
+@import '../renderer/styles/buttons.css';
+
+/* ── Update Dialog Window ── */
+
+body {
+  font-family: var(--font-system);
+  font-size: 13px;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  user-select: none;
+  padding: var(--space-xl);
+}
+
+.update-dialog {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.update-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+}
+
+.update-version {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-bottom: var(--space-lg);
+}
+
+.update-notes {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: var(--space-lg);
+  max-height: 200px;
+  overflow-y: auto;
+  margin-bottom: var(--space-xl);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.update-progress {
+  margin-bottom: var(--space-lg);
+}
+
+.update-progress-bar {
+  height: 4px;
+  background: var(--border-color);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.update-progress-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.update-progress-text {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: var(--space-xs);
+  text-align: center;
+}
+
+.update-actions {
+  display: flex;
+  gap: var(--space-md);
+  justify-content: flex-end;
+}
